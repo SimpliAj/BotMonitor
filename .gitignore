@@ -1,0 +1,5 @@
+monitored-bots.json
+status-monitor-config.json
+Backup/
+.env
+node_modules/

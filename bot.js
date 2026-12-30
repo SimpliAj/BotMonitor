@@ -584,6 +584,7 @@ function startUpdateInterval(guild) {
 
 client.on('interactionCreate', async (interaction) => {
   if (!interaction.isChatInputCommand()) return;
+  if (interaction.user.id !== "774679828594163802") return interaction.reply({ content: "No permission.", flags: 64 });
 
   const { commandName } = interaction;
 
